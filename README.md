@@ -1,10 +1,9 @@
 # ***Proyecto de Ingeniería de Software Ágil***
 
-| Identificación   |
+| Equipo Scrum |
 | ----------------------------------------------- |
 | Integrantes: Milena Dos Santos, Andrés Fraga, Federico Barrios, Giuliano Rositto, Nicolás De Lucca, Andrés Wilchinski |
 | Nombre de la Aplicación: PartidoFácil |
-| Link al vídeo con la Demo: https://www.youtube.com/watch?v=sCFZwjHa-Ck |
 
 ![Scrum](./Imagenes/Caratula/scrum-framework-e1484746184745-800x573.png)
 
